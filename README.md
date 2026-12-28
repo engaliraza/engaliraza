@@ -2,7 +2,7 @@
 
 **Senior QA Engineer · Test Automation · AI & Voice Agent Evaluation**
 
-9+ years in software QA · 21,000+ hours on Upwork · Top Rated Plus · Islamabad, Pakistan
+9+ years in software QA · 22,000+ hours on Upwork · Top Rated Plus · Islamabad, Pakistan
 
 I test web and mobile applications, APIs, and AI agents. When a defect crosses layers, I follow it from the user interface through the API to the database. I also implement targeted fixes in existing codebases and verify them through pull requests and staging builds.
 
