@@ -1,10 +1,35 @@
 # Ali Raza
 
-**Senior QA Engineer · Test Automation · AI & Voice Agent Evaluation**
+**Senior QA and AI QA Engineer**
 
 9+ years in software QA · 22,000+ hours on Upwork · Top Rated Plus · Islamabad, Pakistan
 
 I test web and mobile applications, APIs, and AI agents. When a defect crosses layers, I follow it from the user interface through the API to the database. I also implement targeted fixes in existing codebases and verify them through pull requests and staging builds.
+
+## Published work
+
+Two demonstration projects, built in December 2026 with AI assistance. The applications and all data are fictional, and neither is client work.
+
+### [Playwright and TypeScript test automation](https://github.com/engaliraza/playwright-typescript-qa-portfolio)
+
+A user saves a presentation, closes it, and opens it again. Is everything still there, and can it still be edited?
+
+- **Start with the flagship test:** [`presentation-persistence.spec.ts`](https://github.com/engaliraza/playwright-typescript-qa-portfolio/blob/main/tests/e2e/presentation-persistence.spec.ts) reopens saved work in a second, independent browser context and edits it once more.
+- **Regression suite:** 119 browser, API, accessibility, and AI-output checks. [Every push](https://github.com/engaliraza/playwright-typescript-qa-portfolio/actions/workflows/ci.yml) runs the browser tests in Chromium, Firefox, and WebKit.
+- **Proof that the tests notice:** ten deliberate defects are switched on one at a time, and the matching tests must fail for the expected reason. [How it works](https://github.com/engaliraza/playwright-typescript-qa-portfolio/blob/main/docs/DEFECT-DETECTION.md)
+
+### [Healthcare CRM: test design, regression, and defect reporting](https://github.com/engaliraza/healthcare-crm-manual-qa-portfolio)
+
+An admissions CRM with six roles, two facilities, and two time zones, tested from the requirements to a release recommendation. The focus is role-based access, scheduling, consent, and approvals.
+
+| Open | What it shows |
+| --- | --- |
+| [QA sample pack (PDF)](https://github.com/engaliraza/healthcare-crm-manual-qa-portfolio/blob/main/deliverables/reports/Healthcare-CRM-QA-Sample-Pack.pdf) | Three bug reports with evidence, retest results, ten test cases, and a release recommendation |
+| [Excel workbook](https://github.com/engaliraza/healthcare-crm-manual-qa-portfolio/blob/main/deliverables/Healthcare-CRM-QA-Portfolio.xlsx) | 156 documented test cases with results and a QA dashboard |
+| [Defect reports (PDF)](https://github.com/engaliraza/healthcare-crm-manual-qa-portfolio/blob/main/deliverables/reports/Healthcare-CRM-Bug-Reports.pdf) | 32 genuine defects, all corrected and retested, and 10 controlled defects that test the test suite |
+| [Traceability matrix](https://github.com/engaliraza/healthcare-crm-manual-qa-portfolio/blob/main/docs/13-traceability.md) | 92 requirements linked to test cases and defects |
+
+**Limits:** Playwright scripts executed 151 of the 156 cases. The other five are open: three acceptance cases, a screen reader check, and Safari. No person has executed the cases by hand, and nothing here is a statement about healthcare compliance.
 
 ## How I test
 
@@ -23,10 +48,10 @@ I traced the sequence of events and documented what the agent disclosed and when
 
 ## Tools I use
 
-- **Automation** — Playwright, TypeScript, Postman
-- **Investigation** — SQL, PostgreSQL, Chrome DevTools
-- **Mobile testing** — Android Studio, emulators, physical Android and iOS devices
-- **Development and review** — GitHub, pull requests, Cursor, Claude
+- **Automation:** Playwright, TypeScript, Postman
+- **Investigation:** SQL, PostgreSQL, Chrome DevTools
+- **Mobile testing:** Android Studio, emulators, physical Android and iOS devices
+- **Development and review:** GitHub, pull requests, Cursor, Claude
 
 ## Release decisions
 
