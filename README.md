@@ -8,7 +8,17 @@ I test web and mobile applications, APIs, and AI agents. When a defect crosses l
 
 ## Published work
 
-Two demonstration projects, built in December 2026 with AI assistance. The applications and all data are fictional, and neither is client work.
+Three demonstration projects, built in December 2026 and January 2027 with AI assistance. The applications and all data are fictional, and none of them is client work.
+
+### [AI agent evaluation: did it happen, or did it only sound like it?](https://github.com/engaliraza/ai-agent-evaluation-qa-portfolio)
+
+An assistant tells a caller that the appointment is booked. Does the appointment exist?
+
+- **Start with the flagship test:** [`test_success_is_not_fulfillment.py`](https://github.com/engaliraza/ai-agent-evaluation-qa-portfolio/blob/main/tests/flagship/test_success_is_not_fulfillment.py) plays one call again and again with the same friendly ending, and changes only what really happened behind it.
+- **Measured, with its misses:** on 64 conversations written before the evaluator existed, it found 31 of 38 failures with 5 false alarms. An evaluator that reads only the last reply found 3. [Results and open cases](https://github.com/engaliraza/ai-agent-evaluation-qa-portfolio/blob/main/docs/09-results-and-open-cases.md)
+- **For a quick look:** [sample pack (PDF)](https://github.com/engaliraza/ai-agent-evaluation-qa-portfolio/blob/main/deliverables/AI-Agent-Evaluation-Sample-Pack.pdf)
+
+**Limits:** scripted transcripts of a fictional clinic. No live model, no audio, and no person labelled or executed the cases.
 
 ### [Playwright and TypeScript test automation](https://github.com/engaliraza/playwright-typescript-qa-portfolio)
 
